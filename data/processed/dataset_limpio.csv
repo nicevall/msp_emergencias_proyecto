@@ -1,0 +1,184 @@
+provincia,canton,atenciones_emergencia,hospitalizaciones,total_atenciones,ratio_hospitalizacion,categoria_volumen
+Azuay,Camilo Ponce Enriquez,18427,506,18933,2.75,Medio
+Azuay,Chordeleg,532,9,541,1.69,Muy bajo
+Azuay,Cuenca,63361,7901,71262,12.47,Alto
+Azuay,Giron,5437,1055,6492,19.4,Bajo
+Azuay,Gualaceo,11457,1421,12878,12.4,Medio
+Azuay,Nabon,2739,122,2861,4.45,Bajo
+Azuay,Paute,5615,1061,6676,18.9,Bajo
+Azuay,Santa Isabel,8014,829,8843,10.34,Bajo
+Azuay,Sigsig,5264,933,6197,17.72,Bajo
+Bolivar,Caluma,1667,0,1667,0,Bajo
+Bolivar,Chillanes,7219,444,7663,6.15,Bajo
+Bolivar,Chimbo,73,0,73,0,Muy bajo
+Bolivar,Echeandia,1922,0,1922,0,Bajo
+Bolivar,Guaranda,12541,2480,15021,19.78,Medio
+Bolivar,San Miguel,7273,0,7273,0,Bajo
+Carchi,Bolivar,37,5,42,13.51,Muy bajo
+Carchi,Espejo,3501,519,4020,14.82,Bajo
+Carchi,Mira,4220,90,4310,2.13,Bajo
+Carchi,Montufar,6891,639,7530,9.27,Bajo
+Carchi,San Pedro De Huaca,81,15,96,18.52,Muy bajo
+Carchi,Tulcan,10034,2016,12050,20.09,Medio
+Cañar,Azogues,14778,4254,19032,28.79,Medio
+Cañar,Biblian,3350,107,3457,3.19,Bajo
+Cañar,Cañar,6755,2169,8924,32.11,Bajo
+Cañar,Deleg,3225,62,3287,1.92,Bajo
+Cañar,La Troncal,25569,1727,27296,6.75,Medio
+Cañar,Suscal,2832,113,2945,3.99,Bajo
+Chimborazo,Alausi,3565,520,4085,14.59,Bajo
+Chimborazo,Chunchi,2879,575,3454,19.97,Bajo
+Chimborazo,Colta,4303,431,4734,10.02,Bajo
+Chimborazo,Cumanda,449,0,449,0,Muy bajo
+Chimborazo,Guamote,2734,549,3283,20.08,Bajo
+Chimborazo,Pallatanga,120,0,120,0,Muy bajo
+Chimborazo,Riobamba,46339,12308,58647,26.56,Medio
+Cotopaxi,La Mana,25552,0,25552,0,Medio
+Cotopaxi,Latacunga,47099,6742,53841,14.31,Medio
+Cotopaxi,Pangua,6534,592,7126,9.06,Bajo
+Cotopaxi,Pujili,16753,379,17132,2.26,Medio
+Cotopaxi,Salcedo,10586,667,11253,6.3,Medio
+Cotopaxi,Saquisili,9416,0,9416,0,Bajo
+Cotopaxi,Sigchos,4261,290,4551,6.81,Bajo
+El Oro,Arenillas,19166,853,20019,4.45,Medio
+El Oro,Atahualpa,400,0,400,0,Muy bajo
+El Oro,Chilla,48,0,48,0,Muy bajo
+El Oro,El Guabo,19585,1641,21226,8.38,Medio
+El Oro,Huaquillas,19996,866,20862,4.33,Medio
+El Oro,Las Lajas,0,0,0,0,Muy bajo
+El Oro,Machala,49959,2728,52687,5.46,Medio
+El Oro,Pasaje,40492,2103,42595,5.19,Medio
+El Oro,Piñas,5235,808,6043,15.43,Bajo
+El Oro,Portovelo,3038,0,3038,0,Bajo
+El Oro,Santa Rosa,35329,3731,39060,10.56,Medio
+El Oro,Zaruma,5233,601,5834,11.48,Bajo
+Esmeraldas,Atacames,16252,879,17131,5.41,Medio
+Esmeraldas,Eloy Alfaro,21334,1294,22628,6.07,Medio
+Esmeraldas,Esmeraldas,92755,6334,99089,6.83,Alto
+Esmeraldas,Muisne,14044,549,14593,3.91,Medio
+Esmeraldas,Quininde,24260,3146,27406,12.97,Medio
+Esmeraldas,Rioverde,5846,29,5875,0.5,Bajo
+Esmeraldas,San Lorenzo,18616,695,19311,3.73,Medio
+Galapagos,San Cristobal,12311,373,12684,3.03,Medio
+Galapagos,Santa Cruz,10883,359,11242,3.3,Medio
+Guayas,Balzar,25944,1440,27384,5.55,Medio
+Guayas,Daule,18470,2343,20813,12.69,Medio
+Guayas,Duran,62446,0,62446,0,Alto
+Guayas,El Empalme,28657,2022,30679,7.06,Medio
+Guayas,El Triunfo,23137,1394,24531,6.02,Medio
+Guayas,Guayaquil,647566,45557,693123,7.04,Alto
+Guayas,Milagro,33327,2649,35976,7.95,Medio
+Guayas,Naranjal,26186,2284,28470,8.72,Medio
+Guayas,Naranjito,17762,840,18602,4.73,Medio
+Guayas,Pedro Carbo,29284,0,29284,0,Medio
+Guayas,Playas,18203,1301,19504,7.15,Medio
+Guayas,Salitre,20121,792,20913,3.94,Medio
+Guayas,San Jacinto De Yaguachi,15013,633,15646,4.22,Medio
+Guayas,Santa Lucia,20146,0,20146,0,Medio
+Imbabura,Antonio Ante,9550,593,10143,6.21,Bajo
+Imbabura,Cotacachi,5237,683,5920,13.04,Bajo
+Imbabura,Ibarra,9310,3880,13190,41.68,Bajo
+Imbabura,Otavalo,7643,1706,9349,22.32,Bajo
+Imbabura,Pimampiro,366,169,535,46.17,Muy bajo
+Imbabura,San Miguel De Urcuqui,24,37,61,154.17,Muy bajo
+Loja,Calvas,5152,709,5861,13.76,Bajo
+Loja,Catamayo,7506,0,7506,0,Bajo
+Loja,Chaguarpamba,4,0,4,0,Muy bajo
+Loja,Espindola,3000,454,3454,15.13,Bajo
+Loja,Gonzanama,26,0,26,0,Muy bajo
+Loja,Loja,23803,5764,29567,24.22,Medio
+Loja,Macara,5928,982,6910,16.57,Bajo
+Loja,Paltas,3501,1177,4678,33.62,Bajo
+Loja,Puyango,5576,797,6373,14.29,Bajo
+Loja,Quilanga,820,0,820,0,Muy bajo
+Loja,Saraguro,2411,478,2889,19.83,Bajo
+Loja,Zapotillo,2924,0,2924,0,Bajo
+Los Rios,Baba,31351,1283,32634,4.09,Medio
+Los Rios,Babahoyo,78043,4665,82708,5.98,Alto
+Los Rios,Buena Fe,27850,563,28413,2.02,Medio
+Los Rios,Montalvo,10610,0,10610,0,Medio
+Los Rios,Quevedo,51810,6754,58564,13.04,Alto
+Los Rios,Urdaneta,37668,1800,39468,4.78,Medio
+Los Rios,Ventanas,41476,1750,43226,4.22,Medio
+Los Rios,Vinces,29447,2106,31553,7.15,Medio
+Manabi,24 De Mayo,13485,0,13485,0,Medio
+Manabi,Bolivar,18475,1931,20406,10.45,Medio
+Manabi,Chone,33159,4957,38116,14.95,Medio
+Manabi,El Carmen,23252,1332,24584,5.73,Medio
+Manabi,Flavio Alfaro,19021,1633,20654,8.59,Medio
+Manabi,Jama,2008,0,2008,0,Bajo
+Manabi,Jipijapa,32907,2961,35868,9,Medio
+Manabi,Junin,7146,0,7146,0,Bajo
+Manabi,Manta,95858,5929,101787,6.19,Alto
+Manabi,Montecristi,88,0,88,0,Muy bajo
+Manabi,Olmedo,9308,0,9308,0,Bajo
+Manabi,Pajan,8952,1287,10239,14.38,Bajo
+Manabi,Pedernales,28614,2853,31467,9.97,Medio
+Manabi,Pichincha,17525,753,18278,4.3,Medio
+Manabi,Portoviejo,106679,8653,115332,8.11,Alto
+Manabi,Puerto Lopez,11542,0,11542,0,Medio
+Manabi,Rocafuerte,14509,515,15024,3.55,Medio
+Manabi,San Vicente,5960,14,5974,0.23,Bajo
+Manabi,Santa Ana,23666,0,23666,0,Medio
+Manabi,Sucre,11253,3310,14563,29.41,Medio
+Manabi,Tosagua,24840,3,24843,0.01,Medio
+Morona Santiago,Gualaquiza,7081,1985,9066,28.03,Bajo
+Morona Santiago,Limon Indanza,4508,915,5423,20.3,Bajo
+Morona Santiago,Morona,10592,1342,11934,12.67,Medio
+Morona Santiago,Palora,4481,203,4684,4.53,Bajo
+Morona Santiago,San Juan Bosco,0,0,0,0,Muy bajo
+Morona Santiago,Santiago,4460,1158,5618,25.96,Bajo
+Morona Santiago,Sucua,10131,2292,12423,22.62,Medio
+Morona Santiago,Taisha,2462,880,3342,35.74,Bajo
+Morona Santiago,Tiwintza,860,0,860,0,Muy bajo
+Napo,Archidona,1605,479,2084,29.84,Bajo
+Napo,Carlos Julio Arosemena Tola,139,0,139,0,Muy bajo
+Napo,El Chaco,398,0,398,0,Muy bajo
+Napo,Quijos,720,337,1057,46.81,Muy bajo
+Napo,Tena,13519,3970,17489,29.37,Medio
+Orellana,Aguarico,689,130,819,18.87,Muy bajo
+Orellana,La Joya De Los Sachas,15192,167,15359,1.1,Medio
+Orellana,Loreto,2839,587,3426,20.68,Bajo
+Orellana,Orellana,20101,4457,24558,22.17,Medio
+Pastaza,Arajuno,1427,0,1427,0,Bajo
+Pastaza,Mera,236,0,236,0,Muy bajo
+Pastaza,Pastaza,26125,4129,30254,15.8,Medio
+Pastaza,Santa Clara,124,0,124,0,Muy bajo
+Pichincha,Cayambe,9805,1733,11538,17.67,Bajo
+Pichincha,Distrito Metropolitano De Quito,304792,46845,351637,15.37,Alto
+Pichincha,Mejia,8087,1802,9889,22.28,Bajo
+Pichincha,Pedro Moncayo,6452,435,6887,6.74,Bajo
+Pichincha,Pedro Vicente Maldonado,674,0,674,0,Muy bajo
+Pichincha,Puerto Quito,2646,0,2646,0,Bajo
+Pichincha,Rumiñahui,11136,836,11972,7.51,Medio
+Pichincha,San Miguel De Los Bancos,2159,0,2159,0,Bajo
+Santa Elena,La Libertad,20112,0,20112,0,Medio
+Santa Elena,Salinas,40368,3515,43883,8.71,Medio
+Santa Elena,Santa Elena,25841,4928,30769,19.07,Medio
+Santo Domingo De Los Tsachilas,La Concordia,19986,0,19986,0,Medio
+Santo Domingo De Los Tsachilas,Santo Domingo,82997,10011,93008,12.06,Alto
+Sucumbios,Cascales,544,54,598,9.93,Muy bajo
+Sucumbios,Cuyabeno,705,76,781,10.78,Muy bajo
+Sucumbios,Gonzalo Pizarro,489,90,579,18.4,Muy bajo
+Sucumbios,Lago Agrio,4655,3304,7959,70.98,Bajo
+Sucumbios,Putumayo,1219,99,1318,8.12,Bajo
+Sucumbios,Shushufindi,14614,2117,16731,14.49,Medio
+Sucumbios,Sucumbios,152,11,163,7.24,Muy bajo
+Tungurahua,Ambato,64262,9444,73706,14.7,Alto
+Tungurahua,Baños De Agua Santa,22944,593,23537,2.58,Medio
+Tungurahua,Cevallos,1457,0,1457,0,Bajo
+Tungurahua,Mocha,1696,0,1696,0,Bajo
+Tungurahua,Patate,2036,0,2036,0,Bajo
+Tungurahua,Quero,16827,0,16827,0,Medio
+Tungurahua,San Pedro De Pelileo,15787,506,16293,3.21,Medio
+Tungurahua,Santiago De Pillaro,7763,381,8144,4.91,Bajo
+Tungurahua,Tisaleo,533,0,533,0,Muy bajo
+Zamora Chinchipe,Centinela Del Condor,1323,0,1323,0,Bajo
+Zamora Chinchipe,Chinchipe,2805,647,3452,23.07,Bajo
+Zamora Chinchipe,El Pangui,2045,0,2045,0,Bajo
+Zamora Chinchipe,Nangaritza,958,0,958,0,Muy bajo
+Zamora Chinchipe,Palanda,1379,26,1405,1.89,Bajo
+Zamora Chinchipe,Paquisha,1747,0,1747,0,Bajo
+Zamora Chinchipe,Yacuambi,766,0,766,0,Muy bajo
+Zamora Chinchipe,Yantzaza,11171,3011,14182,26.95,Medio
+Zamora Chinchipe,Zamora,11091,2113,13204,19.05,Medio

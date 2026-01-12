@@ -1,0 +1,35 @@
+parametro,valor,unidad,fuente,tipo
+tasa_llegadas_global,407.04,pacientes/hora,MSP 2020 (calculado),Real
+llegadas_dia_promedio,9768.97,pacientes/día,MSP 2020 (calculado),Real
+llegadas_madrugada_00_06,244.22,pacientes/hora,Literature + MSP 2020,Estimado
+llegadas_manana_06_12,488.45,pacientes/hora,Literature + MSP 2020,Estimado
+llegadas_tarde_12_18,569.86,pacientes/hora,Literature + MSP 2020,Estimado
+llegadas_noche_18_00,325.63,pacientes/hora,Literature + MSP 2020,Estimado
+triage_nivel_I,5,%,Acuerdo MSP 000005169,Estimado
+triage_nivel_II,15,%,Acuerdo MSP 000005169,Estimado
+triage_nivel_III,30,%,Acuerdo MSP 000005169,Estimado
+triage_nivel_IV,35,%,Acuerdo MSP 000005169,Estimado
+triage_nivel_V,15,%,Acuerdo MSP 000005169,Estimado
+prob_examenes_nivel_I_II,80,%,Emergency Medicine Journal,Estimado
+prob_examenes_nivel_III,60,%,Emergency Medicine Journal,Estimado
+prob_examenes_nivel_IV_V,20,%,Emergency Medicine Journal,Estimado
+tipo_examen_solo_lab,30,%,Emergency Medicine Journal,Estimado
+tipo_examen_solo_radio,25,%,Emergency Medicine Journal,Estimado
+tipo_examen_ambos,45,%,Emergency Medicine Journal,Estimado
+tiempo_consulta_nivel_I,20,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_consulta_nivel_II,20,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_consulta_nivel_III,15,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_consulta_nivel_IV_V,8,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_consulta_fasttrack,5.7,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_laboratorio,45,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_imagenologia,30,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_observacion_min,360,minutos,Sistema Manchester + Literatura,Estimado
+tiempo_observacion_max,1440,minutos,Sistema Manchester + Literatura,Estimado
+medicos_turno_manana,4,médicos,Hospital Eugenio Espejo (referencia),Configuración
+medicos_turno_tarde,4,médicos,Hospital Eugenio Espejo (referencia),Configuración
+medicos_turno_noche,3,médicos,Hospital Eugenio Espejo (referencia),Configuración
+camas_observacion,8,camas,Hospital Eugenio Espejo (referencia),Configuración
+personal_laboratorio,2,técnicos,Hospital Eugenio Espejo (referencia),Configuración
+tecnologos_imagen,1,tecnólogos,Hospital Eugenio Espejo (referencia),Configuración
+ratio_hospitalizacion,9.17,%,MSP 2020 (calculado),Real
+tasa_abandono_IV_V,2.5,%,Literatura médica,Estimado

@@ -1,0 +1,8 @@
+variable,tipo,unidad,descripcion,fuente
+provincia,texto,NA,Provincia de ubicación del establecimiento,MSP Ecuador - Datos abiertos 2020
+canton,texto,NA,Cantón de ubicación del establecimiento,MSP Ecuador - Datos abiertos 2020
+atenciones_emergencia,entero,pacientes/año,Total de atenciones de emergencia con menos de 24 horas (año 2020),MSP Ecuador - Datos abiertos 2020
+hospitalizaciones,entero,pacientes/año,Total de atenciones que requirieron hospitalización (año 2020),MSP Ecuador - Datos abiertos 2020
+total_atenciones,entero,pacientes/año,Suma de atenciones de emergencia + hospitalizaciones,MSP Ecuador - Datos abiertos 2020
+ratio_hospitalizacion,decimal,porcentaje,Porcentaje de atenciones que requirieron hospitalización,MSP Ecuador - Datos abiertos 2020
+categoria_volumen,texto,categoría,"Clasificación por volumen: Alto (≥50k), Medio (10k-50k), Bajo (1k-10k), Muy bajo (<1k)",MSP Ecuador - Datos abiertos 2020

@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "proyecto": "MSP Emergencias - Grupo 1",
+    "fecha_generacion": "2026-01-11 19:56:07",
+    "dataset_fuente": "MSP_Emergencias_2020.csv",
+    "total_parametros": 34
+  },
+  "datos_base": {
+    "total_emergencias_2020": 3575443,
+    "total_hospitalizaciones_2020": 327863,
+    "dias_periodo": 366
+  },
+  "parametros": {
+    "tasa_llegadas_global": {
+      "valor": 407.04,
+      "unidad": "pacientes/hora",
+      "fuente": "MSP 2020 (calculado)",
+      "tipo": "Real"
+    },
+    "llegadas_dia_promedio": {
+      "valor": 9768.97,
+      "unidad": "pacientes/día",
+      "fuente": "MSP 2020 (calculado)",
+      "tipo": "Real"
+    },
+    "llegadas_madrugada_00_06": {
+      "valor": 244.22,
+      "unidad": "pacientes/hora",
+      "fuente": "Literature + MSP 2020",
+      "tipo": "Estimado"
+    },
+    "llegadas_manana_06_12": {
+      "valor": 488.45,
+      "unidad": "pacientes/hora",
+      "fuente": "Literature + MSP 2020",
+      "tipo": "Estimado"
+    },
+    "llegadas_tarde_12_18": {
+      "valor": 569.86,
+      "unidad": "pacientes/hora",
+      "fuente": "Literature + MSP 2020",
+      "tipo": "Estimado"
+    },
+    "llegadas_noche_18_00": {
+      "valor": 325.63,
+      "unidad": "pacientes/hora",
+      "fuente": "Literature + MSP 2020",
+      "tipo": "Estimado"
+    },
+    "triage_nivel_I": {
+      "valor": 5,
+      "unidad": "%",
+      "fuente": "Acuerdo MSP 000005169",
+      "tipo": "Estimado"
+    },
+    "triage_nivel_II": {
+      "valor": 15,
+      "unidad": "%",
+      "fuente": "Acuerdo MSP 000005169",
+      "tipo": "Estimado"
+    },
+    "triage_nivel_III": {
+      "valor": 30,
+      "unidad": "%",
+      "fuente": "Acuerdo MSP 000005169",
+      "tipo": "Estimado"
+    },
+    "triage_nivel_IV": {
+      "valor": 35,
+      "unidad": "%",
+      "fuente": "Acuerdo MSP 000005169",
+      "tipo": "Estimado"
+    },
+    "triage_nivel_V": {
+      "valor": 15,
+      "unidad": "%",
+      "fuente": "Acuerdo MSP 000005169",
+      "tipo": "Estimado"
+    },
+    "prob_examenes_nivel_I_II": {
+      "valor": 80,
+      "unidad": "%",
+      "fuente": "Emergency Medicine Journal",
+      "tipo": "Estimado"
+    },
+    "prob_examenes_nivel_III": {
+      "valor": 60,
+      "unidad": "%",
+      "fuente": "Emergency Medicine Journal",
+      "tipo": "Estimado"
+    },
+    "prob_examenes_nivel_IV_V": {
+      "valor": 20,
+      "unidad": "%",
+      "fuente": "Emergency Medicine Journal",
+      "tipo": "Estimado"
+    },
+    "tipo_examen_solo_lab": {
+      "valor": 30,
+      "unidad": "%",
+      "fuente": "Emergency Medicine Journal",
+      "tipo": "Estimado"
+    },
+    "tipo_examen_solo_radio": {
+      "valor": 25,
+      "unidad": "%",
+      "fuente": "Emergency Medicine Journal",
+      "tipo": "Estimado"
+    },
+    "tipo_examen_ambos": {
+      "valor": 45,
+      "unidad": "%",
+      "fuente": "Emergency Medicine Journal",
+      "tipo": "Estimado"
+    },
+    "tiempo_consulta_nivel_I": {
+      "valor": 20,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_consulta_nivel_II": {
+      "valor": 20,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_consulta_nivel_III": {
+      "valor": 15,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_consulta_nivel_IV_V": {
+      "valor": 8,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_consulta_fasttrack": {
+      "valor": 5.7,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_laboratorio": {
+      "valor": 45,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_imagenologia": {
+      "valor": 30,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_observacion_min": {
+      "valor": 360,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "tiempo_observacion_max": {
+      "valor": 1440,
+      "unidad": "minutos",
+      "fuente": "Sistema Manchester + Literatura",
+      "tipo": "Estimado"
+    },
+    "medicos_turno_manana": {
+      "valor": 4,
+      "unidad": "médicos",
+      "fuente": "Hospital Eugenio Espejo (referencia)",
+      "tipo": "Configuración"
+    },
+    "medicos_turno_tarde": {
+      "valor": 4,
+      "unidad": "médicos",
+      "fuente": "Hospital Eugenio Espejo (referencia)",
+      "tipo": "Configuración"
+    },
+    "medicos_turno_noche": {
+      "valor": 3,
+      "unidad": "médicos",
+      "fuente": "Hospital Eugenio Espejo (referencia)",
+      "tipo": "Configuración"
+    },
+    "camas_observacion": {
+      "valor": 8,
+      "unidad": "camas",
+      "fuente": "Hospital Eugenio Espejo (referencia)",
+      "tipo": "Configuración"
+    },
+    "personal_laboratorio": {
+      "valor": 2,
+      "unidad": "técnicos",
+      "fuente": "Hospital Eugenio Espejo (referencia)",
+      "tipo": "Configuración"
+    },
+    "tecnologos_imagen": {
+      "valor": 1,
+      "unidad": "tecnólogos",
+      "fuente": "Hospital Eugenio Espejo (referencia)",
+      "tipo": "Configuración"
+    },
+    "ratio_hospitalizacion": {
+      "valor": 9.17,
+      "unidad": "%",
+      "fuente": "MSP 2020 (calculado)",
+      "tipo": "Real"
+    },
+    "tasa_abandono_IV_V": {
+      "valor": 2.5,
+      "unidad": "%",
+      "fuente": "Literatura médica",
+      "tipo": "Estimado"
+    }
+  }
+}

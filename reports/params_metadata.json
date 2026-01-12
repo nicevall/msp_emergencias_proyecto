@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "fecha": "2026-01-11",
+  "autores": ["Fabian Campoverde", "Wilson Martinez", "Nicolas Cevallos", "Madeleine Jimenez"],
+  "descripcion": "Parámetros para modelo de simulación de servicios de emergencia MSP Ecuador",
+  "referencias": [
+    "Acuerdo Ministerial MSP 000005169 - Sistema de Triaje Manchester",
+    "Emergency Medicine Journal - Circadian patterns",
+    "Hospital Eugenio Espejo - Estadísticas operativas",
+    "MSP Ecuador - Datos Abiertos 2020"
+  ]
+}

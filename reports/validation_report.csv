@@ -1,0 +1,8 @@
+check,descripcion,resultado,detalle
+CHECK 1,No valores negativos en datos numéricos,PASS,"Emergencias OK: TRUE, Hospitalizaciones OK: TRUE"
+CHECK 2,Distribución triage suma 100%,PASS,Suma actual: 100.0% (tolerancia: ±0.1%)
+CHECK 3,Distribución tipo examen suma 100%,PASS,Suma actual: 100.0% (tolerancia: ±0.1%)
+CHECK 4,Tiempos consulta en rango [5-60] min,PASS,Rango actual: [5.7 - 20.0] min
+CHECK 5,Ratio hospitalización en rango [5%-15%],PASS,Ratio actual: 9.17%
+CHECK BONUS 1,Integridad temporal (sin NA),PASS,NA encontrados: 0
+CHECK BONUS 2,Consistencia recursos (médicos por turno),PASS,"Mañana: 4, Tarde: 4, Noche: 3"
